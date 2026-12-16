@@ -921,7 +921,7 @@ class m_bro {
             return false;
         }
         //Prevent windows separator and some specials characters
-        if (preg_match("/[\x00\/\x01-\x1f\x7f\\\\]/", $name) === 1) {
+        if (preg_match("/[\x00\/\x01-\x1f\x7f\\\\:*?\"<>|]/", $name) === 1) {
             return false;
         }
         //Don't escape from current path
